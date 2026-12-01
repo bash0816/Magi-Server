@@ -195,7 +195,9 @@
         "claude-opus-4-6-and-4-5-models",
         "claude-opus-4-5-deprecation",
         "claude-opus-45",
-        "claude-models-on-google-cloud-anthropic-managed"
+        "claude-models-on-google-cloud-anthropic-managed",
+        "claude-sonnet-4-5-retirement",
+        "claude-opus-4-8-removal"
       ]
     }
   },
