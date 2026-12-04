@@ -198,7 +198,8 @@
         "claude-models-on-google-cloud-anthropic-managed",
         "claude-sonnet-4-5-retirement",
         "claude-opus-4-8-removal",
-        "claude-managed-agents-for-amazon-bedrock"
+        "claude-managed-agents-for-amazon-bedrock",
+        "claude-managed-agents-on-amazon-bedrock"
       ]
     }
   },
