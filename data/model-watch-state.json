@@ -138,7 +138,8 @@
         "gemini-omni-1.2-flash",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
-        "gemini-4-neon"
+        "gemini-4-neon",
+        "gemini-nano-banana-3"
       ]
     },
     "claude": {
