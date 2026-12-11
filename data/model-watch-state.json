@@ -139,7 +139,8 @@
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-4-neon",
-        "gemini-nano-banana-3"
+        "gemini-nano-banana-3",
+        "gemini-transcribe-1"
       ]
     },
     "claude": {
