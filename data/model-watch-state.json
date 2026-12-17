@@ -206,7 +206,16 @@
         "claude-opus-4-8-removal",
         "claude-managed-agents-for-amazon-bedrock",
         "claude-managed-agents-on-amazon-bedrock",
-        "claude-fa46"
+        "claude-fa46",
+        "claude-self-serve",
+        "claude-setup",
+        "claude-tag-bundle-repositories-and-plugins",
+        "claude-tag-bundle-repositories",
+        "claude-tag-bundle-plugins",
+        "claude-flow",
+        "claude-id-token-signatures",
+        "claude-connections",
+        "claude-scopes-tokens-and-claims"
       ]
     }
   },
