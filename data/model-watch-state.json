@@ -126,7 +126,8 @@
         "gpt-6.3-astra",
         "gpt-6.1-terra-healthcare",
         "gpt-6-luna-healthcare",
-        "gpt-6.3-astra-healthcare"
+        "gpt-6.3-astra-healthcare",
+        "gpt-live-1.2"
       ]
     },
     "gemini": {
