@@ -223,7 +223,9 @@
         "claude-sonnet-5-6",
         "claude-opus-5-6-google-cloud-anthropic-managed",
         "claude-opus-5-6-google-cloud-google-managed",
-        "claude-fable-4b"
+        "claude-fable-4b",
+        "claude-tag-bundle-credentials-and-domains",
+        "claude-ta4a"
       ]
     }
   },
