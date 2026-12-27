@@ -154,10 +154,10 @@
             "api"
           ],
           "available_from": "2025-11-24",
-          "deprecated_at": null,
-          "deprecated_source": null,
-          "shutdown_at": null,
-          "shutdown_source": null
+          "deprecated_at": "2026-11-23",
+          "deprecated_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "shutdown_at": "2027-01-22",
+          "shutdown_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
         },
         {
           "id": "claude-sonnet-5-5",
@@ -193,19 +193,6 @@
             "api"
           ],
           "available_from": "2026-02-17",
-          "deprecated_at": null,
-          "deprecated_source": null,
-          "shutdown_at": null,
-          "shutdown_source": null
-        },
-        {
-          "id": "claude-sonnet-4-5-20250929",
-          "label": "Claude Sonnet 4.5",
-          "transport": [
-            "cli",
-            "api"
-          ],
-          "available_from": "2025-09-29",
           "deprecated_at": null,
           "deprecated_source": null,
           "shutdown_at": null,
@@ -471,10 +458,10 @@
             "api"
           ],
           "available_from": "2026-10-13",
-          "deprecated_at": null,
-          "deprecated_source": null,
-          "shutdown_at": null,
-          "shutdown_source": null
+          "deprecated_at": "2026-12-15",
+          "deprecated_source": "https://ai.google.dev/gemini-api/docs/deprecations",
+          "shutdown_at": "2026-12-15",
+          "shutdown_source": "https://ai.google.dev/gemini-api/docs/deprecations"
         },
         {
           "id": "gemini-3.6-flash",
@@ -561,10 +548,10 @@
             "api"
           ],
           "available_from": "2026-08-15",
-          "deprecated_at": null,
-          "deprecated_source": null,
-          "shutdown_at": null,
-          "shutdown_source": null
+          "deprecated_at": "2026-12-01",
+          "deprecated_source": "https://ai.google.dev/gemini-api/docs/deprecations",
+          "shutdown_at": "2026-12-01",
+          "shutdown_source": "https://ai.google.dev/gemini-api/docs/deprecations"
         },
         {
           "id": "gemini-2.5-pro",
@@ -573,10 +560,10 @@
             "api"
           ],
           "available_from": "2026-08-15",
-          "deprecated_at": null,
-          "deprecated_source": null,
-          "shutdown_at": null,
-          "shutdown_source": null
+          "deprecated_at": "2026-12-01",
+          "deprecated_source": "https://ai.google.dev/gemini-api/docs/deprecations",
+          "shutdown_at": "2026-12-01",
+          "shutdown_source": "https://ai.google.dev/gemini-api/docs/deprecations"
         },
         {
           "id": "gemini-2.5-flash-lite",
@@ -658,32 +645,8 @@
           "shutdown_source": null
         },
         {
-          "id": "claude-sonnet-4.5",
-          "label": "Claude Sonnet 4.5",
-          "transport": [
-            "cli"
-          ],
-          "available_from": "2026-08-31",
-          "deprecated_at": "2026-09-01",
-          "shutdown_at": "2026-09-01",
-          "deprecated_source": "https://github.blog/changelog/2026-08-31-selected-github-copilot-models-deprecated/",
-          "shutdown_source": "https://github.blog/changelog/2026-08-31-selected-github-copilot-models-deprecated/"
-        },
-        {
           "id": "claude-haiku-4.5",
           "label": "Claude Haiku 4.5",
-          "transport": [
-            "cli"
-          ],
-          "available_from": "2026-08-31",
-          "deprecated_at": null,
-          "shutdown_at": null,
-          "deprecated_source": null,
-          "shutdown_source": null
-        },
-        {
-          "id": "claude-fable-5",
-          "label": "Claude Fable 5",
           "transport": [
             "cli"
           ],
@@ -708,6 +671,366 @@
         {
           "id": "claude-opus-4.8-fast",
           "label": "Claude Opus 4.8 (fast mode)",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-08-31",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-5.6-sol",
+          "label": "GPT-5.6 Sol",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-08-31",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-5.6-luna",
+          "label": "GPT-5.6 Luna",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-08-31",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-5.3-codex",
+          "label": "GPT-5.3-Codex",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-08-31",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-fable-5.1",
+          "label": "Claude Fable 5.1",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-fable-5.2",
+          "label": "Claude Fable 5.2",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-haiku-5.5",
+          "label": "Claude Haiku 5.5",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-opus-5.5",
+          "label": "Claude Opus 5.5",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-opus-5.6",
+          "label": "Claude Opus 5.6",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "label": "Claude Sonnet 5.5",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-sonnet-5.6",
+          "label": "Claude Sonnet 5.6",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-5.4-nano",
+          "label": "GPT-5.4 nano",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6-astra",
+          "label": "GPT-6 Astra",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6-luna",
+          "label": "GPT-6 Luna",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6-sol",
+          "label": "GPT-6 Sol",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6.1-sol",
+          "label": "GPT-6.1 Sol",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6.1-terra",
+          "label": "GPT-6.1 Terra",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6.2-astra",
+          "label": "GPT-6.2 Astra",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "label": "GPT-6.2 Sol",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gpt-6.3-astra",
+          "label": "GPT-6.3 Astra",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gemini-4-carbon",
+          "label": "Gemini 4 Carbon",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "label": "Gemini 4 Hydrogen",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gemini-4-neon",
+          "label": "Gemini 4 Neon",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "gemini-helium",
+          "label": "Gemini Helium",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "mai-code-2",
+          "label": "MAI Code 2",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "mai-code-2-flash",
+          "label": "MAI Code 2 Flash",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "label": "Kimi K3.1 Pro",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "grok-4.5",
+          "label": "Grok 4.5",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "grok-4.7",
+          "label": "Grok 4.7",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-12-27",
+          "deprecated_at": null,
+          "shutdown_at": null,
+          "deprecated_source": null,
+          "shutdown_source": null
+        },
+        {
+          "id": "claude-sonnet-4.5",
+          "label": "Claude Sonnet 4.5",
+          "transport": [
+            "cli"
+          ],
+          "available_from": "2026-08-31",
+          "deprecated_at": "2026-09-01",
+          "shutdown_at": "2026-09-01",
+          "deprecated_source": "https://github.blog/changelog/2026-08-31-selected-github-copilot-models-deprecated/",
+          "shutdown_source": "https://github.blog/changelog/2026-08-31-selected-github-copilot-models-deprecated/"
+        },
+        {
+          "id": "claude-fable-5",
+          "label": "Claude Fable 5",
           "transport": [
             "cli"
           ],
@@ -754,32 +1077,8 @@
           "shutdown_source": "https://github.blog/changelog/2026-08-31-selected-github-copilot-models-deprecated/"
         },
         {
-          "id": "gpt-5.6-sol",
-          "label": "GPT-5.6 Sol",
-          "transport": [
-            "cli"
-          ],
-          "available_from": "2026-08-31",
-          "deprecated_at": null,
-          "shutdown_at": null,
-          "deprecated_source": null,
-          "shutdown_source": null
-        },
-        {
           "id": "gpt-5.6-terra",
           "label": "GPT-5.6 Terra",
-          "transport": [
-            "cli"
-          ],
-          "available_from": "2026-08-31",
-          "deprecated_at": null,
-          "shutdown_at": null,
-          "deprecated_source": null,
-          "shutdown_source": null
-        },
-        {
-          "id": "gpt-5.6-luna",
-          "label": "GPT-5.6 Luna",
           "transport": [
             "cli"
           ],
@@ -804,18 +1103,6 @@
         {
           "id": "gpt-5.4",
           "label": "GPT-5.4",
-          "transport": [
-            "cli"
-          ],
-          "available_from": "2026-08-31",
-          "deprecated_at": null,
-          "shutdown_at": null,
-          "deprecated_source": null,
-          "shutdown_source": null
-        },
-        {
-          "id": "gpt-5.3-codex",
-          "label": "GPT-5.3-Codex",
           "transport": [
             "cli"
           ],
